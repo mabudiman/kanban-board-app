@@ -2,6 +2,13 @@
 
 A collaborative, real-time Kanban board inspired by Trello — built with Next.js, Supabase, and Clerk.
 
+[![Deployed on Vercel](https://img.shields.io/badge/vercel-deployed-brightgreen?logo=vercel&logoColor=white)](https://kanban-board-app-delta.vercel.app/)
+[![Next.js](https://img.shields.io/badge/Next.js-16.2.6-black?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06b6d4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Clerk](https://img.shields.io/badge/Auth-Clerk-6c47ff?logo=clerk&logoColor=white)](https://clerk.com/)
+[![Supabase](https://img.shields.io/badge/Database-Supabase-3ecf8e?logo=supabase&logoColor=white)](https://supabase.com/)
+
 **[Live Demo →](https://kanban-board-app-delta.vercel.app/)**
 
 ---
